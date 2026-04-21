@@ -1,0 +1,26 @@
+@model JokesWebApp.Models.Joke
+
+@{
+    ViewData["Title"] = "Create Joke";
+}
+
+<h1>Create Joke</h1>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label asp-for="JokesQuestion" class="control-label"></label>
+        <input asp-for="JokesQuestion" class="form-control" />
+        <span asp-validation-for="JokesQuestion" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="JokesAnswer" class="control-label"></label>
+        <input asp-for="JokesAnswer" class="form-control" />
+        <span asp-validation-for="JokesAnswer" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,77 @@
+@model JokesWebApp.Models.Joke
+
+@{
+    ViewData["Title"] = "Joke Details";
+}
+
+<h1>Joke Details</h1>
+
+<div class="glass-card">
+    <dl class="row">
+        <dt class="col-sm-2">Question</dt>
+        <dd class="col-sm-10">@Model.JokesQuestion</dd>
+
+        <dt class="col-sm-2">Answer</dt>
+        <dd class="col-sm-10">@Model.JokesAnswer</dd>
+
+        <dt class="col-sm-2">Likes</dt>
+        <dd class="col-sm-10">@Model.Likes</dd>
+
+        <dt class="col-sm-2">Dislikes</dt>
+        <dd class="col-sm-10">@Model.Dislikes</dd>
+    </dl>
+</div>
+
+<div class="mb-3 card-action p-2">
+    <form asp-action="Like" method="post" class="d-inline me-2">
+        <input type="hidden" name="id" value="@Model.Id" />
+        <button type="submit" class="btn btn-success">👍 Like</button>
+    </form>
+
+    <form asp-action="Dislike" method="post" class="d-inline me-2">
+        <input type="hidden" name="id" value="@Model.Id" />
+        <button type="submit" class="btn btn-danger">👎 Dislike</button>
+    </form>
+
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+</div>
+
+<hr />
+
+<h2>Comments</h2>
+
+@if (Model.Comments != null && Model.Comments.Any())
+{
+    <div class="mb-3">
+        @foreach (var comment in Model.Comments.OrderByDescending(c => c.CreatedAt))
+        {
+            <div class="comment-card mb-2">
+                <strong>@comment.UserName</strong>
+                <small class="text-muted">@comment.CreatedAt.ToLocalTime().ToString("g")</small>
+                <p>@comment.Text</p>
+            </div>
+        }
+    </div>
+}
+else
+{
+    <p class="text-muted">No comments yet. Be the first to comment!</p>
+}
+
+@if (User.Identity?.IsAuthenticated ?? false)
+{
+    <form asp-action="AddComment" method="post">
+        <input type="hidden" name="jokeId" value="@Model.Id" />
+        <div class="mb-3">
+            <label for="commentText" class="form-label">Add a comment</label>
+            <textarea name="commentText" id="commentText" class="form-control" rows="3" maxlength="500" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Post comment</button>
+    </form>
+}
+else
+{
+    <p>Please <a asp-area="Identity" asp-page="/Account/Login">log in</a> to like or comment.</p>
+}
+

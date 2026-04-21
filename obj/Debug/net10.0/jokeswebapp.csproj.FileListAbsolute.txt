@@ -1,0 +1,548 @@
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\appsettings.json
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\JokesWebApp.staticwebassets.runtime.json
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\JokesWebApp.staticwebassets.endpoints.json
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\JokesWebApp.exe
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\JokesWebApp.deps.json
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\JokesWebApp.runtimeconfig.json
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\JokesWebApp.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\JokesWebApp.pdb
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\BouncyCastle.Cryptography.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Humanizer.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\K4os.Compression.LZ4.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\K4os.Hash.xxHash.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\MySql.Data.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\MySql.EntityFrameworkCore.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ZstdSharp.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\ssebi\JokesWebApp\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.csproj.AssemblyReference.cache
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.AssemblyInfoInputs.cache
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.AssemblyInfo.cs
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.csproj.CoreCompileInputs.cache
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.RazorAssemblyInfo.cache
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.RazorAssemblyInfo.cs
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\scopedcss\bundle\JokesWebApp.styles.css
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\scopedcss\projectbundle\JokesWebApp.bundle.scp.css
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\c4ft6y72lf-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ou7tljym85-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\92xisqcecq-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\w7ul67zu25-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\zolu8pyr7c-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\hi3ybcl5rd-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\p0xxgcawug-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\wo9vf3iflo-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\owx9jamm2v-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\shovcvdlka-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\fsov0xhoc4-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\u9f4xhrp98-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\dpob0jyn1q-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\55zm6idof9-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\1b15neu9q7-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\oz7rq69y0r-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ec893gpr9o-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\1cs9pc5ogx-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\fkqlwyas9o-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\r984xd8xvv-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\lgi5kpi2r8-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\czcfat9m76-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\fa4oi39oaq-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\2wrv3fro5h-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\kjudrgmkyc-{0}-06098lyss8-06098lyss8.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\sr7kf5ad2l-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\snsg0av40h-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\5xtodwhf8u-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\67ag8iw953-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\oevh6j8ms8-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\1472o7qrhb-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\rk8b637fyv-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\pl0s9iw8oo-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\gm8kga3f7p-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\x5ymvqfxye-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\d9iaaoy5v7-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\zeb9rrylhx-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\h70grma4yx-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\4ij3p0m8qs-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\oqmk1azd14-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\t8oiv08qsg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\meeo0dw4gh-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\0g88vn34wj-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\m9u60qj3tv-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\4jizepujnh-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\vogrg50yy8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\p1cdtpluwv-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\80rlgnz80k-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\7vn7sgpcn9-{0}-356vix0kms-356vix0kms.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\1unjwn09bf-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ghjcrf6ric-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ovnt8g31p6-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\3yxbsv4eg8-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\5c3isjvw6s-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\bp8gq5sq34-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\zz1tv6wasx-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\k379cpt133-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\cp90hbzyo1-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\z4evgysrc8-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\iri7geuiz3-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\5sb45mbg4w-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\qglkgc4uop-{0}-9ifzocw51q-9ifzocw51q.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\ywutwbn2i8-{0}-9ifzocw51q-9ifzocw51q.gz
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWeb.0D95136F.Up2Date
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.dll
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\refint\JokesWebApp.dll
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.pdb
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\JokesWebApp.genruntimeconfig.cache
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\ref\JokesWebApp.dll
+C:\Users\ssebi\JokesWebApp\obj\Debug\net10.0\compressed\uwcp4lxaud-{0}-0r7nnt3keb-0r7nnt3keb.gz
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\appsettings.json
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\JokesWebApp.staticwebassets.runtime.json
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\JokesWebApp.staticwebassets.endpoints.json
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\JokesWebApp.exe
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\JokesWebApp.deps.json
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\JokesWebApp.runtimeconfig.json
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\JokesWebApp.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\JokesWebApp.pdb
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Humanizer.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.Data.Sqlite.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\SQLitePCLRaw.core.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\ASIF JOYCE\jokeswebapp\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.csproj.AssemblyReference.cache
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.AssemblyInfoInputs.cache
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.AssemblyInfo.cs
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.csproj.CoreCompileInputs.cache
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.RazorAssemblyInfo.cache
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.RazorAssemblyInfo.cs
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\scopedcss\bundle\JokesWebApp.styles.css
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\scopedcss\projectbundle\JokesWebApp.bundle.scp.css
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.dll
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\refint\JokesWebApp.dll
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.pdb
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\JokesWebApp.genruntimeconfig.cache
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\ref\JokesWebApp.dll
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\xddt5x0ess-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\g2oqsgeqp8-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\8unzh43z75-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\9dp0nony2v-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\3r6m49pvwa-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\t7e2ybfyeu-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\i67q47yquh-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\92e3d3mxv1-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\439avucgcs-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\t6bqmhcjuy-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\8nv3dcjyy6-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\qfpml13hir-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\vtyywyjc53-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\4qb7yq1yne-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\jxnl5y1hz2-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\3kmtfw58ej-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\4mvseb6inp-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\3y632jucrz-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\cwmb63ekg7-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\3ab9lj3nur-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\rl2s9r49fi-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\uqse2vl7g0-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\hy7r32m8ot-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\rtxl4ene82-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\636iz0y725-{0}-06098lyss8-06098lyss8.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\g4ozuagupe-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\imyd4tuiap-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\jjvr8t3e09-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\yr9yv3qst2-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\cmr0xdwns9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\3bb8gr8xy6-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\3jhkiagyw3-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\25807dehfg-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\brmast5z8e-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ifj0c5zqce-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\kmfnn11vpc-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\xm4uhsrfbc-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\5t69hbediz-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\eyccmmglw6-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\9zwaqkuld2-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\1j6lk9tmyl-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\c4lvoyab2d-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\y7yhexfdko-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ax4vmescyf-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\1u7nebxrpi-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\l44ttrsiec-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\wjogxkcidp-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\uamlm8urmx-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\m8advjsl8e-{0}-356vix0kms-356vix0kms.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\j9m49mo53z-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\kklc8ymcgv-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\58ph8dj9h9-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\p8olo14alk-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\6qr2muo3fw-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\lnkgcftjg1-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\cvc2tlz31k-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\xsyntori0c-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\raqgf73kqs-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\ozcu3cnsf2-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\lcgwyk3nwa-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\na9a19szcp-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\vt4jmq072j-{0}-9ifzocw51q-9ifzocw51q.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\7ujoz7qkng-{0}-9ifzocw51q-9ifzocw51q.gz
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\jokesweb.93BD7478.Up2Date
+C:\Users\ASIF JOYCE\jokeswebapp\obj\Debug\net10.0\compressed\wwo6rlohgc-{0}-13j9pcc0jt-13j9pcc0jt.gz

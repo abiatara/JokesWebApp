@@ -1,0 +1,73 @@
+@model IEnumerable<JokesWebApp.Models.Joke>
+
+@{
+    ViewData["Title"] = "Jokes";
+}
+
+<h1>Jokes</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New Joke</a>
+    <a asp-action="ShowSearchForm" class="btn btn-secondary">Search Jokes</a>
+</p>
+
+
+@if (Model != null && Model.Any())
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>
+                    @Html.DisplayNameFor(model => model.JokesQuestion)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.JokesAnswer)
+                </th>
+                <th>
+                    Likes
+                </th>
+                <th>
+                    Dislikes
+                </th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                var currentUrl = Context.Request.Path + Context.Request.QueryString;
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.JokesQuestion)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.JokesAnswer)
+                    </td>
+                    <td>
+                        <form asp-action="Like" method="post" class="d-inline">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <input type="hidden" name="returnUrl" value="@currentUrl" />
+                            <button type="submit" class="btn btn-success">👍 @item.Likes</button>
+                        </form>
+                    </td>
+                    <td>
+                        <form asp-action="Dislike" method="post" class="d-inline">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <input type="hidden" name="returnUrl" value="@currentUrl" />
+                            <button type="submit" class="btn btn-danger">👎 @item.Dislikes</button>
+                        </form>
+                    </td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                        <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                        <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No jokes found</p>
+}

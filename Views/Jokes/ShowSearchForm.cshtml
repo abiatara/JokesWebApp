@@ -1,0 +1,15 @@
+@{
+    ViewData["Title"] = "Search Jokes";
+}
+
+<h1>Search Jokes</h1>
+
+<form asp-action="ShowSearchResults" method="get" class="form-inline mb-3">
+    <div class="form-group">
+        <label for="SearchPhrase" class="mr-2">Keyword:</label>
+        <input type="text" name="SearchPhrase" id="SearchPhrase" class="form-control mr-2" />
+    </div>
+    <button type="submit" class="btn btn-primary">Search</button>
+</form>
+
+<a asp-action="Index" class="btn btn-secondary">Back to Jokes</a>
